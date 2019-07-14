@@ -23,9 +23,6 @@ This data is stored in a sqlite database and can be:
 * filtered by european locations
 * sorted by call or frequency
 
-Have fun
-Michael Steiner, OE1MSB
-michael@msteiner.at
 
  
 
