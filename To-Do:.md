@@ -8,6 +8,7 @@
 **Database:**
 * Manual Input of additional frequencies like for PSK, Olivia, Wether etc.
 * Other input formats.
+* Change imported locator data from 4 to 6 digits to allow more accurate distance and bearing calculations.  
 
 **Surface and Code Adaption:**
 * Adaption for FT-817/FT-818
