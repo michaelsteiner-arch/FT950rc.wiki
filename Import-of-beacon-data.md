@@ -21,7 +21,7 @@ ___________________________________________________________________________
 50000   GB3BUX  Nr Buxton        IO93BF  25 HTurnstilesOmni A1    24   0816
 50000.7 F1VJT   Hyeres           JN23XD   2 GP         Omni A1    24   0517                   
 50001   BV2B    Taipei           PL05SA  10 GP         Omni A1    24   0616
-
+</pre>
 =====   End of Snippet   =====
 
 This raw data is read in by the module "beacon.py" to get cleaned, some format error fixing and check of validity is done.
