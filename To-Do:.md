@@ -3,7 +3,7 @@
 * Quick store function.
 
 **Program Start:**
-* Init-File to read in Serial Port Configuration.
+* Init-File to read in Serial Port Configuration. <= Done 2019-07-18
 
 **Database:**
 * Manual Input of additional frequencies like for PSK, Olivia, Wether etc.
