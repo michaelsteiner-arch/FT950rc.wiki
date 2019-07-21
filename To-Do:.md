@@ -1,5 +1,5 @@
 **Controls:**
-* AF-Gain slider code implementation, reading from and setting to TRX like for Power slider.
+* AF-Gain slider code implementation, reading from and setting to TRX like for Power slider. <= Done 2019-07-21
 * Quick store function.
 
 **Program Start:**
