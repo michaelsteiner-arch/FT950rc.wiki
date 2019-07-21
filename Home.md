@@ -12,6 +12,7 @@ Bidirectional data exchange by use of a thread with TRX:
 * mode
 * filter
 * rf-power
+* af-gain
 
 Setting of:
 * attenuator
